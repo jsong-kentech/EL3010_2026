@@ -19,7 +19,7 @@ t_end = 10000; % time period to simulate
 t_vec = 0:dt:t_end;
 M = length(t_vec); % number of time steps
 
-dt_pause = 0.1; % animation duration (sec)
+dt_pause = 0.02; % animation duration (sec)
 
 %% 2D Random walk
 
@@ -64,7 +64,7 @@ end
 % same plot
 % figure(3)
 % plot(x_mat',y_mat')
-return
+
 % animation 
 for m = 1:M
 
